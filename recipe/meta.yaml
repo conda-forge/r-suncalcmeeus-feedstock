@@ -3,7 +3,7 @@
 
 package:
   name: r-suncalcmeeus
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2d9469b5e0390e3501892ff07a1f1c28ed08fbfeae986ffe77aba48c44fe99f1
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
